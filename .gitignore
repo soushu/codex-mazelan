@@ -29,6 +29,12 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Ad-hoc local Playwright checks and screenshots
+test-image-upload.mjs
+test-prod-check.mjs
+test-staging.mjs
+test-screenshots/
+
 # Claude Code
 .claude/
 
@@ -38,4 +44,3 @@ frontend/public/sw.js.map
 frontend/public/workbox-*.js
 frontend/public/workbox-*.js.map
 frontend/public/swe-worker-*.js
-
